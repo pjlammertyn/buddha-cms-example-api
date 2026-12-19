@@ -1,0 +1,20 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+buddha-cms-example-api
+
+# Test / coverage outputs
+*.test
+coverage.out
+
+# Environment files
+.env
+.env.*
+!.env.*.example
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
